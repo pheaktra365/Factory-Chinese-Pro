@@ -1,0 +1,363 @@
+Basics
+你好 សួស្តី hello
+谢谢 អរគុណ thanks
+再见 លាហើយ goodbye
+请 សូម please
+对不起 សុំទោស sorry
+我 ខ្ញុំ I
+你 អ្នក you
+他 គាត់ he
+我们 យើង we
+今天 ថ្ងៃនេះ today
+明天 ថ្ងៃស្អែក tomorrow
+昨天 ម្សិលមិញ yesterday
+一 មួយ one
+二 ពីរ two
+三 បី three
+四 បួន four
+五 ប្រាំ five
+六 ប្រាំមួយ six
+七 ប្រាំពីរ seven
+八 ប្រាំបី eight
+九 ប្រាំបួន nine
+十 ដប់ ten
+百 រយ hundred
+千 ពាន់ thousand
+Daily life
+吃饭 ញ៉ាំបាយ eat
+喝水 ផឹកទឹក drink water
+早上 ពេលព្រឹក morning
+中午 ថ្ងៃត្រង់ noon
+晚上 ពេលល្ងាច evening
+买 ទិញ buy
+多少钱 តម្លៃប៉ុន្មាន how much
+公交车 ឡានក្រុង bus
+左边 ខាងឆ្វេង left
+右边 ខាងស្តាំ right
+电话 ទូរស័ព្ទ phone
+时间 ពេលវេលា time
+Factory introduction
+工厂 រោងចក្រ factory
+车间 រោងជាង workshop
+大门 ច្រកធំ main gate
+门卫 ឆ្មាំទ្វារ gatekeeper
+食堂 អាហារដ្ឋាន canteen
+宿舍 អន្តេវាសិកដ្ឋាន dormitory
+办公室 ការិយាល័យ office
+厂长 ប្រធានរោងចក្រ factory director
+工人 កម្មករ worker
+同事 មិត្តរួមការងារ colleague
+部门 ផ្នែក department
+入口 ច្រកចូល entrance
+Human resources
+人事 បុគ្គលិក personnel
+招聘 ជ្រើសរើសបុគ្គលិក recruit
+员工 និយោជិត employee
+合同 កិច្ចសន្យា contract
+岗位 មុខតំណែង post
+培训 បណ្តុះបណ្តាល training
+试用期 រយៈពេលសាកល្បង probation
+入职 ចូលបម្រើការងារ join company
+辞职 លាឈប់ resign
+福利 អត្ថប្រយោជន៍ benefits
+保险 ធានារ៉ាប់រង insurance
+档案 សំណុំឯកសារ file
+Production
+生产 ផលិតកម្ម production
+产量 បរិមាណផលិត output
+目标 គោលដៅ target
+计划 ផែនការ plan
+进度 វឌ្ឍនភាព progress
+任务 ភារកិច្ច task
+生产线 ខ្សែសង្វាក់ផលិតកម្ម production line
+效率 ប្រសិទ្ធភាព efficiency
+数量 ចំនួន quantity
+产品 ផលិតផល product
+工序 ដំណាក់កាលផលិត process step
+完成 បញ្ចប់ complete
+Quality control
+质量 គុណភាព quality
+检查 ត្រួតពិនិត្យ inspect
+合格 ជាប់ស្តង់ដារ pass inspection
+不良品 ផលិតផលខូច defective item
+标准 ស្តង់ដារ standard
+样品 គំរូ sample
+尺寸 ទំហំ dimensions
+误差 កម្រិតលម្អៀង error margin
+划痕 ស្នាមឆ្កូត scratch
+裂缝 ស្នាមប្រេះ crack
+返工 ធ្វើឡើងវិញ rework
+抽检 ពិនិត្យដោយចៃដន្យ spot check
+Warehouse
+仓库 ឃ្លាំង warehouse
+库存 ស្តុក inventory
+货架 ធ្នើទំនិញ shelf
+托盘 ប៉ាឡែត pallet
+入库 ចូលឃ្លាំង stock in
+出库 ចេញពីឃ្លាំង stock out
+盘点 រាប់ស្តុក stocktake
+存放 រក្សាទុក store
+批次 បាច់ batch
+缺货 អស់ស្តុក out of stock
+叉车 រថយន្តលើកទំនិញ forklift
+管理员 អ្នកគ្រប់គ្រង administrator
+Machinery
+机器 ម៉ាស៊ីន machine
+设备 បរិក្ខារ equipment
+开关 កុងតាក់ switch
+按钮 ប៊ូតុង button
+电机 ម៉ូទ័រ motor
+皮带 ខ្សែពាន belt
+轴承 ប៊ែរីង bearing
+齿轮 កង់ធ្មេញ gear
+压力 សម្ពាធ pressure
+温度 សីតុណ្ហភាព temperature
+速度 ល្បឿន speed
+零件 គ្រឿងបន្លាស់ component
+Raw materials
+原料 វត្ថុធាតុដើម raw material
+塑料 ប្លាស្ទិក plastic
+橡胶 កៅស៊ូ rubber
+钢材 ដែកថែប steel
+铁 ដែក iron
+铜 ទង់ដែង copper
+铝 អាលុយមីញ៉ូម aluminum
+玻璃 កញ្ចក់ glass
+棉花 កប្បាស cotton
+木材 ឈើ timber
+皮革 ស្បែក leather
+纸 ក្រដាស paper
+Purchasing
+采购 លទ្ធកម្ម procurement
+供应商 អ្នកផ្គត់ផ្គង់ supplier
+报价 សម្រង់តម្លៃ quotation
+单价 តម្លៃឯកតា unit price
+总价 តម្លៃសរុប total price
+订单 ការបញ្ជាទិញ order
+折扣 បញ្ចុះតម្លៃ discount
+成本 ថ្លៃដើម cost
+预算 ថវិកា budget
+付款 បង់ប្រាក់ payment
+定金 ប្រាក់កក់ deposit
+发票 វិក្កយបត្រ invoice
+Logistics
+物流 ភស្តុភារ logistics
+运输 ដឹកជញ្ជូន transport
+司机 អ្នកបើកបរ driver
+卡车 ឡានដឹកទំនិញ truck
+送货 ដឹកទំនិញទៅឱ្យ deliver
+收货 ទទួលទំនិញ receive goods
+地址 អាសយដ្ឋាន address
+运费 ថ្លៃដឹកជញ្ជូន freight cost
+路线 ផ្លូវ route
+装车 លើកដាក់ឡាន load truck
+卸货 ទម្លាក់ទំនិញ unload
+到达 មកដល់ arrive
+Packaging
+包装 វេចខ្ចប់ packaging
+纸箱 ប្រអប់កាតុង carton
+袋子 ថង់ bag
+胶带 ស្កុត adhesive tape
+标签 ស្លាក label
+条码 បាកូដ barcode
+重量 ទម្ងន់ weight
+净重 ទម្ងន់សុទ្ធ net weight
+毛重 ទម្ងន់សរុប gross weight
+封口 បិទមាត់ថង់ seal
+泡沫 ស្នោ foam
+打包 ខ្ចប់ pack
+Maintenance
+维修 ជួសជុល repair
+保养 ថែទាំ servicing
+故障 កំហូច malfunction
+工具 ឧបករណ៍ tools
+扳手 សោមួល wrench
+螺丝 វីស screw
+润滑油 ប្រេងរំអិល lubricant
+更换 ផ្លាស់ប្តូរ replace
+清洁 សម្អាត clean
+技术员 អ្នកបច្ចេកទេស technician
+停机 ផ្អាកម៉ាស៊ីន downtime
+测试 សាកល្បង test
+Workplace safety
+安全 សុវត្ថិភាព safety
+危险 គ្រោះថ្នាក់ danger
+出口 ច្រកចេញ exit
+手套 ស្រោមដៃ gloves
+口罩 ម៉ាស់ mask
+安全帽 មួកសុវត្ថិភាព hard hat
+护目镜 វ៉ែនតាការពារ goggles
+警告 ការព្រមាន warning
+事故 ឧបទ្ទវហេតុ accident
+受伤 រងរបួស injured
+急救 សង្គ្រោះបឋម first aid
+紧急 បន្ទាន់ urgent
+Salary
+工资 ប្រាក់ខែ salary
+底薪 ប្រាក់ខែគោល base pay
+奖金 ប្រាក់រង្វាន់ bonus
+补贴 ប្រាក់ឧបត្ថម្ភ allowance
+收入 ចំណូល income
+现金 សាច់ប្រាក់ cash
+银行 ធនាគារ bank
+账户 គណនី account
+转账 ផ្ទេរប្រាក់ transfer
+工资单 បង្កាន់ដៃប្រាក់ខែ payslip
+加薪 ដំឡើងប្រាក់ខែ raise
+美元 ដុល្លារអាមេរិក US dollar
+Overtime
+加班 ធ្វើការថែមម៉ោង overtime
+加班费 ប្រាក់ថែមម៉ោង overtime pay
+夜班 វេនយប់ night shift
+白班 វេនថ្ងៃ day shift
+轮班 ប្តូរវេន rotate shifts
+排班 រៀបចំវេន schedule shifts
+周末 ចុងសប្តាហ៍ weekend
+小时 ម៉ោង hour
+分钟 នាទី minute
+休息 សម្រាក rest
+自愿 ស្ម័គ្រចិត្ត voluntary
+延长 ពន្យារ extend
+Attendance
+考勤 វត្តមាន attendance
+打卡 ស្កេនវត្តមាន clock in or out
+迟到 មកយឺត late
+早退 ចេញមុនម៉ោង leave early
+缺勤 អវត្តមាន absence
+上班 ចូលធ្វើការ start work
+下班 ចេញពីធ្វើការ finish work
+准时 ទាន់ពេល on time
+记录 កំណត់ត្រា record
+签到 ចុះវត្តមាន sign in
+工号 លេខបុគ្គលិក employee ID
+指纹 ស្នាមម្រាមដៃ fingerprint
+Leave
+请假 សុំច្បាប់ request leave
+病假 ច្បាប់ឈឺ sick leave
+事假 ច្បាប់ធុរៈផ្ទាល់ខ្លួន personal leave
+年假 ច្បាប់ប្រចាំឆ្នាំ annual leave
+产假 ច្បាប់សម្រាលកូន maternity leave
+假期 ថ្ងៃឈប់សម្រាក holiday
+申请 ដាក់ពាក្យ apply
+批准 អនុម័ត approve
+原因 មូលហេតុ reason
+证明 លិខិតបញ្ជាក់ proof
+半天 កន្លះថ្ងៃ half day
+回来 ត្រឡប់មកវិញ return
+Meetings
+会议 កិច្ចប្រជុំ meeting
+议程 របៀបវារៈ agenda
+讨论 ពិភាក្សា discuss
+建议 យោបល់ suggestion
+问题 បញ្ហា problem
+决定 សម្រេចចិត្ត decide
+通知 ជូនដំណឹង notify
+参加 ចូលរួម participate
+发言 ថ្លែងមតិ speak up
+总结 សង្ខេប summarize
+会议室 បន្ទប់ប្រជុំ meeting room
+报告 របាយការណ៍ report
+Management
+管理 គ្រប់គ្រង management
+经理 អ្នកគ្រប់គ្រង manager
+主管 ប្រធានផ្នែក supervisor
+组长 ប្រធានក្រុម team leader
+安排 រៀបចំ arrange
+负责 ទទួលខុសត្រូវ be responsible
+分配 បែងចែក allocate
+团队 ក្រុម team
+合作 សហការ cooperate
+沟通 ទំនាក់ទំនង communicate
+解决 ដោះស្រាយ solve
+改进 កែលម្អ improve
+Import and export
+进口 នាំចូល import
+出口商 អ្នកនាំចេញ exporter
+海关 គយ customs
+报关 ប្រកាសគយ customs declaration
+关税 ពន្ធគយ customs duty
+港口 កំពង់ផែ port
+集装箱 កុងតឺន័រ container
+提单 ប័ណ្ណដឹកជញ្ជូន bill of lading
+海运 ដឹកតាមសមុទ្រ sea freight
+空运 ដឹកតាមអាកាស air freight
+货物 ទំនិញ goods
+清关 បំពេញបែបបទគយ customs clearance
+Interview
+面试 សម្ភាសន៍ interview
+简历 ប្រវត្តិរូប résumé
+经验 បទពិសោធន៍ experience
+能力 សមត្ថភាព ability
+学历 កម្រិតសិក្សា education
+专业 ជំនាញ major
+优点 ចំណុចខ្លាំង strength
+缺点 ចំណុចខ្សោយ weakness
+翻译 បកប្រែ translate
+中文 ភាសាចិន Chinese
+柬埔寨 កម្ពុជា Cambodia
+工作 ការងារ work
+Garments
+服装 សម្លៀកបំពាក់ clothing
+布料 ក្រណាត់ fabric
+裁剪 កាត់ក្រណាត់ cutting
+缝纫机 ម៉ាស៊ីនដេរ sewing machine
+针 ម្ជុល needle
+线 អំបោះ thread
+纽扣 ឡេវ button
+拉链 ខ្សែរ៉ូត zipper
+领子 កអាវ collar
+袖子 ដៃអាវ sleeve
+熨烫 អ៊ុត ironing
+颜色 ពណ៌ color
+Electronics
+电子 អេឡិចត្រូនិក electronics
+电路板 បន្ទះសៀគ្វី circuit board
+芯片 បន្ទះឈីប chip
+电池 ថ្ម battery
+电线 ខ្សែភ្លើង wire
+插头 ឌុយភ្លើង plug
+插座 ព្រីភ្លើង socket
+电源 ប្រភពភ្លើង power supply
+屏幕 អេក្រង់ screen
+电压 តង់ស្យុង voltage
+电流 ចរន្តអគ្គិសនី current
+焊接 ផ្សារ welding
+Footwear
+鞋子 ស្បែកជើង shoes
+鞋底 បាតស្បែកជើង sole
+鞋面 ផ្នែកលើស្បែកជើង upper
+鞋带 ខ្សែស្បែកជើង shoelace
+鞋垫 ទ្រនាប់ស្បែកជើង insole
+鞋跟 កែងស្បែកជើង heel
+鞋盒 ប្រអប់ស្បែកជើង shoe box
+尺码 លេខទំហំ size
+胶水 កាវ glue
+运动鞋 ស្បែកជើងកីឡា sneakers
+凉鞋 ស្បែកជើងផ្ទាត់ sandals
+双 គូ pair
+Furniture
+家具 គ្រឿងសង្ហារិម furniture
+桌子 តុ table
+椅子 កៅអី chair
+柜子 ទូ cabinet
+床 គ្រែ bed
+沙发 សាឡុង sofa
+抽屉 ថតតុ drawer
+木板 បន្ទះឈើ plank
+油漆 ថ្នាំលាប paint
+打磨 ខាត់ sanding
+组装 ដំឡើង assemble
+宽度 ទទឹង width
+Office
+文件 ឯកសារ document
+电脑 កុំព្យូទ័រ computer
+打印机 ម៉ាស៊ីនបោះពុម្ព printer
+复印 ថតចម្លង photocopy
+邮件 អ៊ីមែល email
+表格 តារាង form
+签字 ចុះហត្ថលេខា sign
+盖章 បោះត្រា stamp
+资料 ទិន្នន័យ information
+密码 ពាក្យសម្ងាត់ password
+日历 ប្រតិទិន calendar
+文具 សម្ភារៈការិយាល័យ stationery

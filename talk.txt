@@ -1,0 +1,30 @@
+First day|你是新来的吗？|តើអ្នកទើបមកថ្មីមែនទេ?|Are you new here?|是的，今天是我第一天上班。|បាទ ថ្ងៃនេះខ្ញុំចូលធ្វើការថ្ងៃដំបូង។|Yes, today is my first day.
+Meet the manager|你叫什么名字？|អ្នកឈ្មោះអ្វី?|What's your name?|我叫 Pheaktra，很高兴认识您。|ខ្ញុំឈ្មោះ Pheaktra រីករាយដែលបានស្គាល់លោក។|I'm Pheaktra. Nice to meet you.
+Shift start|几点上班？|ចូលធ្វើការម៉ោងប៉ុន្មាន?|When does work start?|早上八点。|ម៉ោងប្រាំបីព្រឹក។|At eight in the morning.
+Find the office|办公室在哪儿？|ការិយាល័យនៅឯណា?|Where is the office?|在二楼。|នៅជាន់ទីពីរ។|On the second floor.
+Counting boxes|这里有几箱？|ទីនេះមានប៉ុន្មានកេស?|How many cartons are here?|一共有十箱。|សរុបមានដប់កេស។|Ten in total.
+Lunch break|去哪儿吃饭？|ទៅញ៉ាំបាយនៅឯណា?|Where shall we eat?|一起去食堂吧。|យើងទៅអាហារដ្ឋានជាមួយគ្នា។|Let's go to the canteen together.
+Getting to work|你怎么来上班？|អ្នកមកធ្វើការដោយរបៀបណា?|How do you get to work?|我骑摩托车来。|ខ្ញុំជិះម៉ូតូមក។|I ride a motorbike.
+Phone call|请问王经理在吗？|សុំសួរថាលោកប្រធានវ៉ាងនៅទេ?|Is Manager Wang there?|请稍等，我去叫他。|សូមរង់ចាំបន្តិច ខ្ញុំទៅហៅគាត់។|One moment, I'll get him.
+Supplies|这个多少钱？|នេះតម្លៃប៉ុន្មាន?|How much is this?|一包两美元。|មួយកញ្ចប់ពីរដុល្លារ។|Two dollars per pack.
+Directions|仓库怎么走？|ទៅឃ្លាំងតាមណា?|How do I get to the warehouse?|一直走，然后左转。|ទៅត្រង់ រួចបត់ឆ្វេង។|Go straight, then turn left.
+Production targets|今天的生产目标是多少？|ថ្ងៃនេះគោលដៅផលិតប៉ុន្មាន?|What's today's production target?|今天要生产一千件。|ថ្ងៃនេះត្រូវផលិតមួយពាន់ដុំ។|We need to produce 1,000 units today.|现在完成了多少？|ឥឡូវធ្វើបានប៉ុន្មានហើយ?|How much is done?|已经完成了百分之八十。|សម្រេចបាន៨០ភាគរយហើយ។|We've finished 80 percent.
+Request leave|明天能请半天假吗？|ស្អែកខ្ញុំសុំច្បាប់កន្លះថ្ងៃបានទេ?|Can I take half a day off tomorrow?|可以，请先填表。|បាន សូមបំពេញបែបបទជាមុន។|Yes, please fill in the form first.
+Overtime|今晚需要加班吗？|យប់នេះត្រូវថែមម៉ោងទេ?|Do we need to work overtime tonight?|需要，加两个小时。|ត្រូវ ថែមពីរម៉ោង។|Yes, two extra hours.
+Clarify a number|您说的是十四还是四十？|លោកថាដប់បួនឬសែសិប?|Did you say fourteen or forty?|四十，四个十。|សែសិប គឺដប់គុណនឹងបួន។|Forty, four tens.
+Interview arrival|你来面试什么岗位？|អ្នកមកសម្ភាសន៍តំណែងអ្វី?|Which role are you interviewing for?|我来面试翻译。|ខ្ញុំមកសម្ភាសន៍តំណែងអ្នកបកប្រែ។|I'm here for the interpreter role.
+Defective items|这批货有什么问题？|ទំនិញបាច់នេះមានបញ្ហាអ្វី?|What's wrong with this batch?|有五件有划痕。|មានប្រាំដុំមានស្នាមឆ្កូត។|Five items have scratches.|拍照了吗？|បានថតរូបហើយឬនៅ?|Did you take photos?|拍了，我发给您。|ថតហើយ ខ្ញុំនឹងផ្ញើជូនលោក។|Yes, I'll send them to you.
+Machine trouble|为什么停机了？|ហេតុអ្វីបានជាផ្អាកម៉ាស៊ីន?|Why did the machine stop?|机器出了故障，技术员正在检查。|ម៉ាស៊ីនខូច អ្នកបច្ចេកទេសកំពុងពិនិត្យ។|It broke down. A technician is checking it.
+Warehouse stock|库存还剩多少？|នៅសល់ស្តុកប៉ុន្មាន?|How much stock is left?|还剩三十箱。|នៅសល់សាមសិបកេស។|Thirty cartons remain.
+Packaging|每箱装多少件？|មួយកេសដាក់ប៉ុន្មានដុំ?|How many units per carton?|每箱装二十件。|មួយកេសដាក់ម្ភៃដុំ។|Twenty units per carton.
+Quality check|尺寸合格吗？|ទំហំត្រូវតាមស្តង់ដារទេ?|Are the dimensions within spec?|不合格，宽了两厘米。|មិនត្រូវទេ លើសទទឹងពីរសង់ទីម៉ែត្រ។|No, it's two centimeters too wide.
+Production delay|为什么进度慢了？|ហេតុអ្វីដំណើរការយឺត?|Why are we behind schedule?|原料晚到了两天。|វត្ថុធាតុដើមមកយឺតពីរថ្ងៃ។|Materials arrived two days late.|什么时候能交货？|ពេលណាអាចប្រគល់ទំនិញបាន?|When can we deliver?|预计周五下午交货。|រំពឹងថាអាចប្រគល់នៅរសៀលថ្ងៃសុក្រ។|We expect to deliver Friday afternoon.
+Team meeting|今天的会议谁来主持？|អ្នកណាដឹកនាំកិច្ចប្រជុំថ្ងៃនេះ?|Who chairs today's meeting?|主管主持，我负责记录。|ប្រធានផ្នែកដឹកនាំ ខ្ញុំកត់ត្រា។|The supervisor chairs it. I'll take notes.
+Salary discussion|你的期望月薪是多少？|អ្នកចង់បានប្រាក់ខែប៉ុន្មាន?|What monthly salary do you expect?|我希望月薪在五百到六百美元之间。|ខ្ញុំចង់បានពី៥០០ដល់៦០០ដុល្លារក្នុងមួយខែ។|I hope for 500 to 600 US dollars.
+Supplier negotiation|订两千件能打折吗？|បញ្ជាទិញពីរពាន់ដុំអាចបញ្ចុះតម្លៃទេ?|Can we get a discount for 2,000 units?|可以给您打九五折。|អាចបញ្ចុះជូនប្រាំភាគរយ។|We can give you five percent off.
+Customer complaint|客户要求退货，怎么办？|អតិថិជនសុំបង្វិលទំនិញ ត្រូវធ្វើដូចម្តេច?|The customer wants a return. What should we do?|先核对订单，再联系客户。|ផ្ទៀងផ្ទាត់ការបញ្ជាទិញសិន រួចទាក់ទងអតិថិជន។|Check the order first, then contact the customer.
+Relay instructions|请告诉大家，下午两点开会。|សូមប្រាប់គ្រប់គ្នាថាប្រជុំម៉ោងពីររសៀល។|Tell everyone we meet at 2 pm.|好的，地点还是原来的会议室吗？|បាន តើនៅបន្ទប់ប្រជុំដដែលមែនទេ?|Sure. Is it in the same meeting room?
+Shift handover|夜班需要注意什么？|វេនយប់ត្រូវប្រុងប្រយ័ត្នអ្វីខ្លះ?|What should the night shift watch for?|请提醒他们核对每箱的标签。|សូមរំលឹកពួកគេឱ្យផ្ទៀងផ្ទាត់ស្លាកគ្រប់កេស។|Remind them to verify each carton label.
+Meeting summary|请总结一下今天的决定。|សូមសង្ខេបសេចក្តីសម្រេចថ្ងៃនេះ។|Please summarize today's decision.|从下周起，每天抽检两次。|ចាប់ពីសប្តាហ៍ក្រោយ ពិនិត្យដោយចៃដន្យពីរដងក្នុងមួយថ្ងៃ។|Starting next week, conduct two spot checks daily.
+Shipment deadline|最迟什么时候报关？|យឺតបំផុតត្រូវប្រកាសគយពេលណា?|What's the customs declaration deadline?|必须在周三中午之前提交资料。|ត្រូវដាក់ឯកសារមុនថ្ងៃត្រង់ថ្ងៃពុធ។|Documents must be submitted before noon on Wednesday.
+Interpret a change|请翻译一下新的交货安排。|សូមបកប្រែការរៀបចំប្រគល់ទំនិញថ្មី។|Please interpret the revised delivery plan.|第一批照常发货，第二批推迟三天。|បាច់ទីមួយផ្ញើតាមធម្មតា បាច់ទីពីរពន្យារបីថ្ងៃ។|The first batch ships as planned. The second is delayed three days.

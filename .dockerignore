@@ -1,0 +1,7 @@
+node_modules
+mobile
+api/bin
+api/obj
+.env
+*.db*
+dist

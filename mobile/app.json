@@ -1,0 +1,1 @@
+{"expo":{"name":"Factory Chinese Pro","slug":"factory-chinese-pro","version":"1.0.0","ios":{"bundleIdentifier":"com.factorychinese.study","infoPlist":{"NSMicrophoneUsageDescription":"Record your Mandarin practice."}},"android":{"package":"com.factorychinese.study","permissions":["RECORD_AUDIO"]}}}
